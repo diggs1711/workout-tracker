@@ -233,6 +233,16 @@
         {"name": "Leg Press", "weight": 95, "sets": [6, 6, 5], "volume": 1615},
         {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "notes": "Pull-ups instead of Lat Pulldown. Full session otherwise.",
+      "exercises": [
+        {"name": "Bench Press", "weight": 60, "sets": [8, 8, 7], "volume": 1380},
+        {"name": "Pull-ups", "weight": 0, "sets": [6, 5, 5], "volume": 0},
+        {"name": "Leg Press", "weight": 95, "sets": [6, 6, 6], "volume": 1710},
+        {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
+      ]
     }
   ]
 }
