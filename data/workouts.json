@@ -243,6 +243,16 @@
         {"name": "Leg Press", "weight": 95, "sets": [6, 6, 6], "volume": 1710},
         {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "notes": "Full session. Bench Press 3x8 complete at 60kg - ready for weight bump.",
+      "exercises": [
+        {"name": "Bench Press", "weight": 60, "sets": [8, 8, 8], "volume": 1440},
+        {"name": "Lat Pulldown", "weight": 61, "sets": [7, 7, 7], "volume": 1281},
+        {"name": "Leg Press", "weight": 95, "sets": [7, 6, 6], "volume": 1805},
+        {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
+      ]
     }
   ]
 }
