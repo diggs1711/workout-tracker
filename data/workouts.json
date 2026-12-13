@@ -253,6 +253,16 @@
         {"name": "Leg Press", "weight": 95, "sets": [7, 6, 6], "volume": 1805},
         {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "notes": "Bench Press new cycle at 65kg. Full session.",
+      "exercises": [
+        {"name": "Bench Press", "weight": 65, "sets": [5, 5, 5], "volume": 975},
+        {"name": "Lat Pulldown", "weight": 61, "sets": [8, 7, 7], "volume": 1342},
+        {"name": "Leg Press", "weight": 95, "sets": [7, 7, 6], "volume": 1900},
+        {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
+      ]
     }
   ]
 }
