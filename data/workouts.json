@@ -263,6 +263,16 @@
         {"name": "Leg Press", "weight": 95, "sets": [7, 7, 6], "volume": 1900},
         {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "notes": "Full session as prescribed.",
+      "exercises": [
+        {"name": "Bench Press", "weight": 65, "sets": [6, 5, 5], "volume": 1040},
+        {"name": "Lat Pulldown", "weight": 61, "sets": [8, 8, 7], "volume": 1403},
+        {"name": "Leg Press", "weight": 95, "sets": [7, 7, 7], "volume": 1995},
+        {"name": "RDL", "weight": 12, "sets": [8, 8, 8], "volume": 288}
+      ]
     }
   ]
 }
